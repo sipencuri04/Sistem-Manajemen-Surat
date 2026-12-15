@@ -23,3 +23,6 @@
 Thumbs.db
 .DS_Store
 *.log
+
+.antigravity_uploads/
+Claude outputs/
